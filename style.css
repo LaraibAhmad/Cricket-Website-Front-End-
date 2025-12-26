@@ -1,0 +1,172 @@
+#header{
+    background-color: navy;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    box-shadow: 5px 5px 15px rgb(0, 0, 0, 0.3);
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+#header h1{
+    color: white;
+    text-align: center;
+}
+
+#sticky_img{
+ position: sticky;
+ top: 0;
+ width: 100%;
+ z-index: -1;
+}
+
+#image_box{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://ninjasfiles.s3.amazonaws.com/asset_0000000000003226_1714596295_pics1.png')
+    ;
+    background-size: cover;
+}
+
+#overlay-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: white;
+    font-size: 1.5rem;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-weight: 600;
+}
+
+.main_content{
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+ .team_member{
+    position: relative;
+    /* border: 2px solid red; */
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.team_member img{
+    width: 300px;
+    height: 200px;
+    display: block;
+    object-fit: cover;
+}
+
+.player-name{
+    position: absolute;
+    bottom: 10px;
+    left: 33.33%;
+    /* border: 1px solid yellow; */
+}
+
+.player-name p{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.star-player-list{
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: white;
+    width: 30%;
+    border-radius: 10px;
+    margin: 30px auto;
+}
+
+.list-heading{
+    position: sticky;
+    top: 0;
+    background-color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+.player-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.player-card img{
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.player-info h3{
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* ranking container */
+.ranking-container {
+  width: 80%;
+  margin: 50px auto;
+  background: #f8f9fa;
+}
+
+/* table design */
+.ranking-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+/* header style */
+.ranking-table th {
+  background-color: navy;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+/* table body style */
+.ranking-table td {
+  text-align: left;
+  color: #333;
+  font-size: 0.95rem;
+  padding: 10px;
+  font-weight: bold;
+}
+
+
+/* alternating row color */
+.ranking-table tbody tr:nth-child(even) {
+  background-color: #f2f6fc;
+}
+
+/* Footer styling */
+.site-footer {
+  background-color: navy;   
+  color: white;                
+  text-align: center;          
+  padding: 20px 0;            
+  margin-top: 40px;            
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.site-footer p {
+  margin: 5px 0;               /* small space between lines */
+}
